@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio - ข้อมูลส่วนตัวและผลงาน" />
+  <title>Portfolio • ข้อมูลส่วนตัว</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><span class="logo-dot"></span> Portfolio</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active"><span class="nav-icon">👤</span> ข้อมูลส่วนตัว</a></li>
+      <li><a href="certificates.html"><span class="nav-icon">🏅</span> เกียรติบัตร</a></li>
+      <li><a href="activities.html"><span class="nav-icon">📸</span> กิจกรรม</a></li>
+      <li><a href="projects.html"><span class="nav-icon">🚀</span> โครงงาน</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <!-- Page Content -->
+  <div class="page-container">
+
+    <!-- Profile Card -->
+    <div class="profile-card fade-in">
+      <div class="profile-banner"></div>
+      <div class="profile-body">
+        <img src="profile.jpg" alt="รูปโปรไฟล์" class="profile-photo" />
+        <div class="profile-info">
+          <h1>นาย ศุภกร อินทร์สุวรรณ์</h1>
+          <span class="profile-badge">🎓 Computer science</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ข้อมูลติดต่อ & การศึกษา -->
+    <div class="section-card fade-in">
+      <div class="section-card-header">
+        <span class="section-icon">📋</span> ข้อมูลติดต่อ & การศึกษา
+      </div>
+      <div class="section-card-body">
+        <div class="info-row">
+          <span class="info-label">Phone:</span>
+          <span>098-826-5167</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Email:</span>
+          <span>supakorn36594@gmail.com</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">GitHub:</span>
+          <span><a href="#">https://github.com/Suphagame</a></span>
+        </div>
+        <hr class="info-divider" />
+        <div class="info-row">
+          <span class="info-label">สถานศึกษา:</span>
+          <span>Huachiew Chalermprakiet University</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">ปีการศึกษา:</span>
+          <span>2023 – ปัจจุบัน | <strong>GPA:</strong> 2.75</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- เกี่ยวกับ -->
+    <div class="section-card fade-in">
+      <div class="section-card-header">
+        <span class="section-icon">💡</span> เกี่ยวกับ
+      </div>
+      <div class="section-card-body">
+        <p class="about-text">
+          นาย ศุภกร อินทร์สุวรรณ์ ชื่อเล่น เกม นักศึกษาชั้นปีที่ 3 อายุ 21 ปี กำลังศึกษาอยู่คณะวิทยาศาสตร์และเทคโนโลยี ที่มีความมุ่งมั่นและความกระตือรือร้นในการพัฒนาซอฟต์แวร์ที่มีคุณภาพและยังสนใจที่จะสมัครฝึกงานทั้งในตำแหน่ง Programmer และ Software tester 
+        </p>
+      </div>
+    </div>
+
+    <!-- ทักษะ -->
+    <div class="section-card fade-in">
+      <div class="section-card-header">
+        <span class="section-icon">🛠️</span> ทักษะความสามารถ
+      </div>
+      <div class="section-card-body">
+
+        <div class="skill-group">
+          <div class="skill-group-title">💻 Programming Languages</div>
+          <div class="skill-tags">
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag basic">TypeScript <small>(พื้นฐาน)</small></span>
+            <span class="skill-tag basic">Node.js <small>(พื้นฐาน)</small></span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">🧩 Frameworks</div>
+          <div class="skill-tags">
+            <span class="skill-tag framework">React</span>
+            <span class="skill-tag framework">Next.js</span>
+            <span class="skill-tag framework">Tailwind CSS</span>
+            <span class="skill-tag framework">Bootstrap 5</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">🗄️ Databases</div>
+          <div class="skill-tags">
+            <span class="skill-tag db">SQL</span>
+            <span class="skill-tag db">MongoDB</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">🧪 Testing & Tools</div>
+          <div class="skill-tags">
+            <span class="skill-tag tool">Playwright <small>(พื้นฐาน)</small></span>
+            <span class="skill-tag tool">Postman</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
